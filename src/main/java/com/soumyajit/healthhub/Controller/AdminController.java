@@ -29,11 +29,4 @@ public class AdminController {
         return ResponseEntity.ok(new ApiResponse<>("User promoted to DOCTOR successfully 🚀"));
     }
 
-    @GetMapping("/hi")
-    public ResponseEntity<ApiResponse<String>> sayHi(){
-        ApiResponse apiResponse = new ApiResponse("Hello from Server");
-        return ResponseEntity.ok(apiResponse);
-    }
-
-
 }
